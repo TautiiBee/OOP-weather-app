@@ -54,8 +54,8 @@ export const shadowTokens: Record<ThemeMode, Record<string, string>> = {
 };
 
 export const fontFamilies = {
-    system: 'system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif',
-    mui: '"Roboto", "Helvetica", "Arial", sans-serif',
+    system: '"Segoe UI", Roboto, "Noto Sans", "DejaVu Sans", Ubuntu, Arial, sans-serif',
+    mui: '"Roboto", "Segoe UI", "Noto Sans", "DejaVu Sans", Arial, sans-serif',
 };
 
 export const sharedTokens: Record<string, string> = {

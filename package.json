@@ -1,6 +1,7 @@
 {
   "name": "my-app",
   "version": "0.1.0",
+  "proxy": "https://api.meteo.lt",
   "private": true,
   "dependencies": {
     "@mui/material": "^5.14.18",

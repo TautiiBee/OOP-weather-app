@@ -5,12 +5,12 @@ class MeteoConnection {
     }
 
     public getWeatherByCity(selectedCity: string) {
-        const response = axios.get(`https://api.meteo.lt/v1/stations/${selectedCity}/observations/latest`);
+        const response = axios.get(`/v1/stations/${selectedCity}/observations/latest`);
         return response;
     }
 
     public getStations() {
-        const response = axios.get('https://api.meteo.lt/v1/stations');
+        const response = axios.get('/v1/stations');
         return response;
     }
 
